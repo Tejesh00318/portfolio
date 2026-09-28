@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gandla Tejesh | DevOps &amp; Cloud Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070B0E;--pn:#0D1418;--pn2:#111B20;--ln:#1B262D;--tx:#EAF1F5;--mu:#8A9AA5;--lime:#B8FF4F;--teal:#4FE3D0;--pink:#FF4F81;--on:#071006;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#F4F7F2;--pn:#fff;--pn2:#EDF2EA;--ln:#D3DCCF;--tx:#0B1410;--mu:#55655C;--lime:#7BC000;--teal:#0E8F81;--pink:#D6285F;--on:#071006}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:300 17px/1.6 "Hanken Grotesk",system-ui,sans-serif}
+.m{font-family:"JetBrains Mono",ui-monospace,monospace}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 32px}
+h1,h2{font-weight:300;letter-spacing:-.055em;line-height:.98;margin:0}
+h1 em,h2 em{font-style:normal;color:var(--lime)}
+.lb{font:500 13px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;height:76px;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;text-decoration:none;margin-right:auto}
+.brand b{border:1px solid var(--lime);color:var(--lime);font:700 13px "JetBrains Mono",monospace;padding:6px 7px;line-height:1}
+nav{display:flex;gap:30px}nav a{font:400 14px "JetBrains Mono",monospace;color:var(--mu);text-decoration:none}nav a:hover{color:var(--lime)}
+.bt{display:inline-flex;align-items:center;gap:10px;font:500 14px "JetBrains Mono",monospace;padding:15px 24px;border:1px solid var(--ln);background:transparent;color:var(--tx);text-decoration:none;cursor:pointer;transition:.2s}
+.bt:hover{border-color:var(--lime);color:var(--lime)}
+.bt.p{background:var(--lime);color:var(--on);border-color:var(--lime);font-weight:700}
+.bt.p:hover{color:var(--on);box-shadow:0 0 0 4px color-mix(in srgb,var(--lime) 25%,transparent)}
+.hero{position:relative;padding:110px 0 80px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--ln) 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,var(--ln) 1px,transparent 1px) 0 0/64px 64px;opacity:.28;mask-image:radial-gradient(70% 70% at 60% 40%,#000,transparent)}
+.orb{position:absolute;right:-120px;top:-60px;width:520px;height:520px;border:1px solid var(--ln);border-radius:50%;animation:spin 60s linear infinite}
+.orb::after{content:"";position:absolute;top:8%;left:50%;width:9px;height:9px;background:var(--lime);box-shadow:0 0 18px var(--lime)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hg{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.av{font:500 13px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);display:flex;gap:10px;align-items:center;margin-bottom:34px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime);animation:pl 2s infinite}
+@keyframes pl{50%{opacity:.35}}
+h1{font-size:clamp(46px,7.2vw,96px)}
+.lead{color:var(--mu);font-size:20px;max-width:32em;margin:30px 0 38px}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.st{display:flex;gap:34px;flex-wrap:wrap;border-top:1px solid var(--ln);margin-top:56px;padding-top:24px;font:400 13px "JetBrains Mono",monospace;color:var(--mu)}
+.st b{color:var(--tx);font-size:18px;margin-right:6px}
+.tm{background:var(--pn);border:1px solid var(--ln);box-shadow:0 40px 90px -30px rgba(0,0,0,.8),0 0 0 1px color-mix(in srgb,var(--lime) 8%,transparent);transform:perspective(1400px) rotateY(-7deg) rotateX(3deg) rotate(-1deg);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.tm:hover,.tm:focus-within{transform:none}
+.tb{display:flex;align-items:center;gap:7px;padding:13px 16px;border-bottom:1px solid var(--ln);font:400 12.5px "JetBrains Mono",monospace;color:var(--mu)}
+.tb i{width:9px;height:9px;border-radius:50%;background:var(--ln)}
+.tb span{margin-left:auto}.tb span::before{content:"● ";color:var(--lime)}
+#o{height:330px;overflow-y:auto;padding:16px 20px;font:400 13.5px/1.7 "JetBrains Mono",monospace;scrollbar-width:thin}
+#o div{white-space:pre-wrap;word-break:break-word}
+#o .c{color:var(--teal)}#o .k{color:var(--lime)}#o .d{color:var(--mu)}#o .e{color:var(--pink)}#o a{color:var(--teal)}
+.pr{display:flex;gap:10px;padding:12px 20px;border-top:1px solid var(--ln);font:400 13.5px "JetBrains Mono",monospace}
+.pr b{color:var(--pink)}.pr input{flex:1;min-width:0;background:none;border:0;color:var(--tx);font:inherit;outline:none;caret-color:var(--lime)}
+.ch{display:flex;gap:8px;flex-wrap:wrap;padding:0 20px 18px}
+.ch button{background:var(--pn2);border:1px solid var(--ln);color:var(--tx);font:400 12.5px "JetBrains Mono",monospace;padding:5px 11px;cursor:pointer}
+.ch button:hover{border-color:var(--lime);color:var(--lime)}
+section{padding:110px 0}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:56px}
+h2{font-size:clamp(38px,5.4vw,66px)}
+.hd p{color:var(--mu);max-width:17em;margin:0;font-size:16px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.cd{background:var(--pn);border:1px solid var(--ln);padding:38px;transition:.25s;position:relative}
+.cd:hover{border-color:color-mix(in srgb,var(--lime) 55%,var(--ln));transform:translateY(-4px)}
+.cd .n{position:absolute;top:28px;right:34px;font:400 13px "JetBrains Mono",monospace;color:var(--mu)}
+.ic{width:56px;height:56px;background:color-mix(in srgb,var(--teal) 14%,var(--pn));display:grid;place-items:center;margin-bottom:38px;color:var(--teal)}
+.ty{font:500 12.5px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.cd h3{font-size:34px;font-weight:300;letter-spacing:-.04em;margin:0 0 14px}
+.cd p{color:var(--mu);margin:0 0 24px}
+.tg{display:flex;gap:9px;flex-wrap:wrap}
+.tg span{font:400 12.5px "JetBrains Mono",monospace;border:1px solid var(--ln);padding:6px 12px}
+.tdb{width:100%;margin-top:30px;padding:22px 0 0;border:0;border-top:1px solid var(--ln);background:none;color:var(--tx);font:500 14px "JetBrains Mono",monospace;display:flex;align-items:center;gap:12px;cursor:pointer;text-align:left}
+.tdb svg{transition:transform .3s}.tdb[aria-expanded=true] svg{transform:rotate(180deg)}
+.dt{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}
+.dt.o{grid-template-rows:1fr}.dt>div{overflow:hidden}
+.dt ul{margin:20px 0 0;padding-left:20px;color:var(--mu);font-size:15.5px}.dt li{margin:8px 0}
+.kit{background:var(--pn);}
+.kg{display:grid;grid-template-columns:300px 1fr;gap:56px}
+.tl{border-left:1px solid var(--ln);display:flex;flex-direction:column}
+.tl button{background:none;border:0;border-left:2px solid transparent;margin-left:-1px;text-align:left;color:var(--mu);font:400 15px "JetBrains Mono",monospace;padding:20px 26px;cursor:pointer;display:flex;gap:18px}
+.tl button span{opacity:.5}
+.tl button[aria-selected=true]{color:var(--lime);border-left-color:var(--lime);background:color-mix(in srgb,var(--lime) 7%,transparent);font-weight:700}
+#chips{display:flex;flex-wrap:wrap;gap:16px;align-content:flex-start}
+#chips span{font:400 15px "JetBrains Mono",monospace;background:var(--pn2);border:1px solid var(--ln);padding:19px 22px;display:flex;align-items:center;gap:12px;animation:in .35s both}
+#chips span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal)}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.ab .big{font-size:27px;line-height:1.35;letter-spacing:-.03em;margin:0 0 30px}
+.ab .sm{color:var(--mu);margin:0 0 34px}
+.ex{display:grid;grid-template-columns:1fr 3fr;gap:20px;border-top:1px solid var(--ln);margin-top:90px;padding-top:34px}
+.ex>.m{color:var(--mu);font-size:13px;text-transform:uppercase}
+.xg{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.xg b{display:block;color:var(--lime);font:700 13px "JetBrains Mono",monospace;margin-bottom:12px}
+.xg h4{margin:0 0 8px;font-size:19px;font-weight:700}.xg small{color:var(--mu);font:400 13px "JetBrains Mono",monospace}
+.ct{background:var(--lime);color:var(--on)}
+.ct .lb{color:#2f5a00}.ct h2 em{color:#3d6b12}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.ct p{max-width:26em}
+.ln{display:flex;flex-direction:column;gap:18px;margin-top:38px;font:500 15px "JetBrains Mono",monospace}
+.ln a{text-decoration:none;display:flex;gap:14px;align-items:center;width:fit-content}.ln a:hover{text-decoration:underline}
+form{background:#0A1013;color:#EAF1F5;padding:38px;display:grid;gap:20px}
+form label{display:grid;gap:10px;font:400 13px "JetBrains Mono",monospace;color:#9db0bd}
+form input,form textarea{background:#111B20;border:1px solid #1E2C33;color:#EAF1F5;padding:16px;font:400 16px "Hanken Grotesk",sans-serif;width:100%}
+form textarea{min-height:120px;resize:vertical}
+form input:focus,form textarea:focus{outline:2px solid #B8FF4F;border-color:#B8FF4F}
+form .bt.p{justify-content:center;width:100%;background:#B8FF4F;color:#071006;border-color:#B8FF4F}
+#fs{font:400 13px "JetBrains Mono",monospace;color:#B8FF4F;min-height:18px}
+footer{background:var(--bg);padding:34px 0 calc(34px + env(safe-area-inset-bottom,0px))}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:400 13px "JetBrains Mono",monospace;color:var(--mu)}
+footer span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime);margin-right:10px}
+footer a{text-decoration:none}
+@media(max-width:900px){.hg,.cards,.kg,.ab,.cg,.ex,.xg{grid-template-columns:1fr}nav{display:none}.hd{flex-direction:column;align-items:flex-start}.tl{flex-direction:row;overflow-x:auto;border-left:0;border-bottom:1px solid var(--ln)}.tl button{border-left:0;border-bottom:2px solid transparent;white-space:nowrap;padding:14px 16px}.tl button[aria-selected=true]{border-bottom-color:var(--lime)}.tm{transform:none}.w{padding:0 20px}section{padding:72px 0}.cd{padding:26px}.orb{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="brand" href="#top"><b>TG</b>Gandla Tejesh</a>
+<nav><a href="#work">Work</a><a href="#toolkit">Toolkit</a><a href="#about">About</a></nav>
+<a class="bt" href="#contact">Let's connect &#8599;</a></div></header>
+
+<main id="top">
+<div class="hero"><div class="orb"></div>
+<div class="w hg">
+<div>
+<div class="av"><i class="dot"></i>Available for DevOps / Cloud roles</div>
+<h1>I build reliable paths <em>from code to cloud.</em></h1>
+<p class="lead">Aspiring DevOps Engineer focused on making deployments repeatable, infrastructure understandable, and teams faster.</p>
+<div class="row"><a class="bt p" href="#work">Explore my work &#8599;</a><a class="bt" href="resume.pdf" download="Gandla_Tejesh_Resume.pdf">Download resume &#8595;</a></div>
+<div class="st"><span><b>03</b>internships</span><span><b>02</b>deployment projects</span><span><b>8.37</b>MCA CGPA</span></div>
+</div>
+<div class="tm" aria-label="Interactive terminal">
+<div class="tb"><i></i><i></i><i></i><span>tejesh@bangalore: ~ &nbsp;online</span></div>
+<div id="o" role="log" aria-live="polite"></div>
+<div class="pr"><b>$</b><input id="i" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command" placeholder="type a command, or click one below"></div>
+<div class="ch" id="ch"></div>
+</div>
+</div></div>
+
+<section id="work"><div class="w">
+<div class="lb">01 / Selected work</div>
+<div class="hd"><h2>Systems I've <em>shipped.</em></h2><p>Open a case study to see the decisions behind each deployment.</p></div>
+<div class="cards">
+<article class="cd"><span class="n">01</span><div class="ic"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></div>
+<div class="ty">Kubernetes deployment</div><h3>Online Book Store</h3>
+<p>A Java application moved from local development to a repeatable container platform with an automated delivery path.</p>
+<div class="tg"><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span><span>Docker Hub</span></div>
+<button class="tdb" aria-expanded="false">View technical details <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+<div class="dt"><div><ul><li>Containerized the Java app with optimized Docker images.</li><li>Docker Compose for simple local multi-container setup.</li><li>Built and published images to Docker Hub for use across environments.</li><li>Deployed with Kubernetes Deployments, Pods and Services.</li><li>GitHub Actions builds the app, creates and pushes the image, and deploys the latest version after each code change.</li></ul></div></div></article>
+<article class="cd"><span class="n">02</span><div class="ic"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5 4.3 4.3 0 0 1 17.5 18z"/></svg></div>
+<div class="ty">Containerized cloud deployment</div><h3>Django on AWS EC2</h3>
+<p>A production-minded Django and PostgreSQL setup orchestrated with Docker Compose and launched on AWS EC2.</p>
+<div class="tg"><span>AWS EC2</span><span>Django</span><span>PostgreSQL</span><span>Docker Compose</span></div>
+<button class="tdb" aria-expanded="false">View technical details <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+<div class="dt"><div><ul><li>Docker Compose runs the app and database as a multi-container setup.</li><li>SECRET_KEY, DB credentials and settings managed through a .env file.</li><li>Custom images (django_app, postgres_db) pushed to Docker Hub.</li><li>Deployed to EC2 (June 2026): resolved port conflicts and Compose install issues, then verified live access on the public IP.</li></ul></div></div></article>
+</div></div></section>
+
+<section id="toolkit" class="kit"><div class="w">
+<div class="lb">02 / The toolkit</div>
+<div class="hd"><h2>Tools for the <em>next deploy.</em></h2><p>A practical stack, growing one experiment at a time.</p></div>
+<div class="kg"><div class="tl" id="tl" role="tablist"></div><div id="chips"></div></div>
+</div></section>
+
+<section id="about"><div class="w">
+<div class="ab"><div><div class="lb">03 / The operator</div><h2>Curious by default. <em>Calm under pressure.</em></h2></div>
+<div><p class="big">I'm Tejesh, an MCA graduate building my foundation across AWS, Linux, Docker, Python, and CI/CD. I enjoy the moment a messy deployment becomes a clear, documented system.</p>
+<p class="sm">Through three internships and hands-on projects, I've learned by troubleshooting real issues: port conflicts, Compose setup, live access, and all the small details that make a release trustworthy.</p>
+<a class="bt" href="#contact" style="padding:0;border:0;color:var(--teal)">Say hello &#8599;</a></div></div>
+<div class="ex"><span class="m">Experience / 2024&ndash;25</span><div class="xg">
+<div><b>01</b><h4>Java Intern</h4><small>Slashmark &middot; Jul&ndash;Sep 2025</small></div>
+<div><b>02</b><h4>Python Intern</h4><small>Skilldzire &middot; Jul&ndash;Aug 2025</small></div>
+<div><b>03</b><h4>ML Intern</h4><small>Take Off Education &middot; Jan&ndash;Apr 2024</small></div></div></div>
+</div></section>
+
+<section id="contact" class="ct"><div class="w cg">
+<div><div class="lb">04 / Open channel</div><h2>Let's make the <em>next release better.</em></h2>
+<p style="margin-top:26px">Have a role, project, or infrastructure problem in mind? My inbox is open.</p>
+<div class="ln"><a href="mailto:tejeshg92@gmail.com">&#9993; tejeshg92@gmail.com</a><a href="https://github.com/Tejesh00318">&#9711; github.com/Tejesh00318 &#8599;</a><a href="https://www.linkedin.com/in/tejesh-gandla-1951b1236/">in LinkedIn &#8599;</a></div></div>
+<form id="f"><label>Your name<input id="fn" required placeholder="Jane Doe"></label><label>Email address<input id="fe" type="email" required placeholder="jane@company.com"></label><label>What's on your mind?<textarea id="fm" required placeholder="Tell me about the opportunity..."></textarea></label><button class="bt p" type="submit">Send message &#8599;</button><div id="fs" role="status"></div></form>
+</div></section>
+</main>
+<footer><div class="w"><div>&copy; 2026 Gandla Tejesh</div><span>built with intent</span><a href="#top">Back to top &#8593;</a></div></footer>
+
+<script>
+const $=s=>document.querySelector(s),o=$('#o'),inp=$('#i');
+const K={Cloud:['AWS EC2','S3','IAM','VPC','CloudWatch','RDS','Lambda','SNS'],Delivery:['Docker','GitHub Actions','Jenkins','Kubernetes','Ansible','Git','Docker Hub'],Systems:['Linux','Ubuntu','Networking','TCP/IP','Windows','SDLC'],Code:['Python','Java','Flask','JavaScript','SQL','PostgreSQL','MySQL']};
+const tl=$('#tl');
+Object.keys(K).forEach((k,i)=>{const b=document.createElement('button');b.setAttribute('role','tab');b.innerHTML='<span>0'+(i+1)+'</span>'+k;b.onclick=()=>tab(k);tl.append(b)});
+function tab(k){[...tl.children].forEach(b=>b.setAttribute('aria-selected',b.textContent.slice(2)===k));$('#chips').innerHTML=K[k].map((x,i)=>'<span style="animation-delay:'+i*40+'ms">'+x+'</span>').join('')}
+tab('Cloud');
+document.querySelectorAll('.tdb').forEach(b=>b.onclick=()=>{const e=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!e);b.nextElementSibling.classList.toggle('o',!e)});
+/* form */
+$('#f').onsubmit=e=>{e.preventDefault();const s='Hello Tejesh, from '+$('#fn').value;const b=encodeURIComponent($('#fm').value+'\n\n'+$('#fn').value+' ('+$('#fe').value+')');$('#fs').textContent='Opening your email app...';location.href='mailto:tejeshg92@gmail.com?subject='+encodeURIComponent(s)+'&body='+b};
+/* terminal */
+const L=(t,c)=>{const d=document.createElement('div');if(c)d.className=c;d.innerHTML=t;o.append(d);o.scrollTop=o.scrollHeight};
+const P=(a)=>a.forEach(x=>L(x));
+const sleep=ms=>new Promise(r=>setTimeout(r,matchMedia('(prefers-reduced-motion:reduce)').matches?0:ms));
+const H=[];let hi=0,busy=false;
+const CMD={
+help:()=>P(['<span class="k">Available commands</span>','  whoami       who I am','  about        short story','  skills [x]   cloud | delivery | systems | code','  projects     what I have shipped','  cat &lt;name&gt;   bookstore | django','  experience   internships','  education    degrees','  certs        certifications','  contact      how to reach me','  resume       download my resume','  deploy       watch my CI/CD pipeline run','  neofetch     system info','  theme x      light | dark','  clear        clear screen','<span class="d">Tip: Tab autocompletes, arrow keys browse history.</span>']),
+whoami:()=>P(['<span class="k">Gandla Tejesh</span>','DevOps &amp; Cloud Engineer (entry level)','MCA graduate &middot; Bangalore, Karnataka']),
+about:()=>P(['MCA graduate building a foundation across AWS, Linux, Docker, Python and CI/CD.','I like turning messy deployments into clear, documented systems.']),
+skills:a=>{const m={cloud:'Cloud',delivery:'Delivery',systems:'Systems',code:'Code'};const k=m[(a[0]||'').toLowerCase()];if(a[0]&&!k)return L('unknown group. try: cloud, delivery, systems, code','e');(k?[k]:Object.keys(K)).forEach(g=>L('<span class="k">'+g.padEnd(9)+'</span>'+K[g].join(', ')));if(k)tab(k)},
+projects:()=>P(['<span class="k">1. Online Book Store</span>  Docker &middot; Kubernetes &middot; GitHub Actions CI/CD','<span class="k">2. Django on AWS EC2</span>  Docker Compose &middot; PostgreSQL &middot; live on a public IP','<span class="d">Run: cat bookstore  or  cat django</span>']),
+cat:a=>{const n=(a[0]||'').toLowerCase();if(n==='bookstore')P(['<span class="k">Online Book Store</span>','- Dockerized Java app, Compose for local setup','- Images published to Docker Hub','- Kubernetes: Deployments, Pods, Services','- GitHub Actions: build, image, push, deploy on every change']);else if(n==='django')P(['<span class="k">Django on AWS EC2</span> (June 2026)','- Django + PostgreSQL via docker-compose','- Secrets in .env, images on Docker Hub','- Fixed port conflicts and Compose install issues','- Verified live on the EC2 public IP']);else L('usage: cat bookstore | django','e')},
+experience:()=>P(['<span class="k">Java Intern</span>      Slashmark          Jul-Sep 2025','<span class="k">Python Intern</span>    Skilldzire         Jul-Aug 2025','  Built a Flask online Python compiler','<span class="k">ML Intern</span>        Take Off Education Jan-Apr 2024']),
+education:()=>P(['<span class="k">MCA</span>  Annamacharya Institute of Science and Technology, 2024-26  CGPA 8.37','<span class="k">BCA</span>  Mother Theresa Degree College, 2021-24  CGPA 8.1']),
+certs:()=>P(['AWS SimuLearn: Cloud Practitioner','AWS Educate: Getting Started with Networking','AWS Educate: Getting Started with Databases','HackerRank: SQL (Intermediate), Java (Basic)','MongoDB Overview: Core Concepts and Architecture']),
+contact:()=>P(['email    <a href="mailto:tejeshg92@gmail.com">tejeshg92@gmail.com</a>','phone    +91-8790164356','github   <a href="https://github.com/Tejesh00318">Tejesh00318</a>','linkedin <a href="https://www.linkedin.com/in/tejesh-gandla-1951b1236/">tejesh-gandla</a>','docker   <a href="https://hub.docker.com/repositories/tej2003">tej2003</a>']),
+resume:()=>{L('Preparing resume...','d');const a=document.createElement('a');a.href='resume.pdf';a.download='Gandla_Tejesh_Resume.pdf';document.body.append(a);a.click();a.remove();L('If nothing downloaded, open the site from the zip so resume.pdf sits next to index.html.','d')},
+neofetch:()=>P(['<span class="k">tejesh</span>@<span class="k">bangalore</span>','os       Linux / Ubuntu','cloud    AWS (EC2, S3, IAM, VPC, RDS)','shell    docker, git, kubectl','langs    Python, Java, C, R','status   <span class="k">open to work</span>']),
+theme:a=>{const t=a[0]==='light'?'light':'dark';document.documentElement.dataset.theme=t;L('theme: '+t)},
+sudo:a=>L(a[0]==='hire-me'?'<span class="k">Permission granted.</span> Redirecting to contact...':'tejesh is not in the sudoers file. This incident will not be reported.',a[0]==='hire-me'?'':'e'),
+ls:()=>L('work/  toolkit/  about/  contact/  resume.pdf'),
+pwd:()=>L('/home/tejesh/portfolio'),
+date:()=>L(new Date().toString()),
+clear:()=>{o.innerHTML=''}};
+CMD.deploy=async()=>{if(busy)return;busy=true;const S=['git push origin main','GitHub Actions: build Java app','docker build -t bookstore .','docker push tej2003/bookstore','kubectl rollout status deployment'];for(const s of S){L('<span class="c">&gt;</span> '+s+' ...');await sleep(650);L('  <span class="k">ok</span>')}L('<span class="k">Deployed.</span> Latest version is live.');busy=false};
+async function run(v){v=v.trim();if(!v)return;H.push(v);hi=H.length;L('<b class="e">$</b> <span class="c">'+v.replace(/</g,'&lt;')+'</span>');const[a,...r]=v.split(/\s+/);const f=CMD[a.toLowerCase()];if(!f)return L('command not found: '+a.replace(/</g,'&lt;')+'. Type <span class="k">help</span>.','e');await f(r);if(a==='sudo'&&r[0]==='hire-me'){await sleep(700);location.hash='contact'}}
+inp.addEventListener('keydown',e=>{if(e.key==='Enter'){const v=inp.value;inp.value='';run(v)}
+else if(e.key==='ArrowUp'&&H.length){e.preventDefault();hi=Math.max(0,hi-1);inp.value=H[hi]}
+else if(e.key==='ArrowDown'){e.preventDefault();hi=Math.min(H.length,hi+1);inp.value=H[hi]||''}
+else if(e.key==='Tab'){e.preventDefault();const m=Object.keys(CMD).filter(k=>k.startsWith(inp.value.toLowerCase()));if(m.length===1)inp.value=m[0]}});
+['whoami','skills','projects','experience','certs','contact','deploy','clear'].forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>run(k);$('#ch').append(b)});
+(async()=>{L('Welcome. Type <span class="k">help</span> to see everything I can show you.','d');await sleep(500);const t='whoami';for(let i=1;i<=t.length;i++){inp.value=t.slice(0,i);await sleep(110)}await sleep(300);inp.value='';run(t)})();
+</script>
+</body>
+</html>
