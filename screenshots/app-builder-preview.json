@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Gandla Tejesh — DevOps & Cloud Engineer",
+      "hasCanvas": false,
+      "bodyTextLen": 3722,
+      "bodyTextHash": "b82ca1fcd359bcd434eb3333e1e6627b630cf547a1a73daa1cd3cf12c341387a",
+      "bodyTextPrefix": "Skip to content Gandla Tejesh Resume Home About Skills Experienc",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Gandla Tejesh — DevOps & Cloud Engineer",
+      "hasCanvas": false,
+      "bodyTextLen": 3722,
+      "bodyTextHash": "b82ca1fcd359bcd434eb3333e1e6627b630cf547a1a73daa1cd3cf12c341387a",
+      "bodyTextPrefix": "Skip to content Gandla Tejesh Resume Home About Skills Experienc",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
